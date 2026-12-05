@@ -20,11 +20,11 @@ select SUM(Stock) from books;
 #6  Find the details of the most expensive book.
 select * from books where price=(select max(price) from books);
 
-# 7 Show all customers who ordered more than 1 quantity of a book.
+#7 Show all customers who ordered more than 1 quantity of a book.
 select o.Customer_ID, c.Name,sum(o.Quantity) as total from orders o join customers c on o.Customer_ID =c. Customer_ID 
 group by o.Customer_ID,c.Name having sum(o.Quantity) > 1;
 
-# 8 Retrieve all orders where the total amount exceeds $20. 
+#8 Retrieve all orders where the total amount exceeds $20. 
 select * from orders where Total_Amount > 20;
 
 #9 List all distinct genres in the bookstore. 
