@@ -63,7 +63,7 @@ Example questions explored through SQL:
 ## 📂 Repository Structure
 
 ```text
-|__ onlinedb.sql
+|__ online_db.sql
 ├── Mini Project_Online Bookstore sales Analysis with SQL
 └── README.md
 ```
